@@ -1,0 +1,9 @@
+.schedule-root { padding: 12px; }
+.sw-header { display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; }
+.sw-title { font-weight: 600; }
+.sw-range button { margin-left: 6px; }
+.sw-legend { font-size: 12px; margin-bottom: 8px; }
+.sw-legend .legend { display:inline-block; padding:2px 6px; border-radius:10px; border:1px solid #ddd; margin-right:6px; }
+.sw-legend .legend-ok { background:#e9f7ef; }
+.sw-legend .legend-warn { background:#fff7e6; }
+.sw-legend .legend-over { background:#ffecec; }

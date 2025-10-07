@@ -1,0 +1,23 @@
+{
+  "widget": {
+    "type": "dashboard",
+    "version": "1.0.0",
+    "name": "Расписание обработок",
+    "description": "Календарь загрузки мастеров по датам обработки и повтора",
+    "short_description": "Календарь загрузки",
+    "installation": true,
+    "locale": ["ru"],
+    "interface": {
+      "locations": ["dashboard"]
+    },
+    "settings": {
+      "fields": [
+        {"name": "PIPELINE_IDS", "type": "text", "required": true, "hint": "ID воронок через запятую"},
+        {"name": "FIELD_ID_PROCESS", "type": "text", "required": true, "hint": "ID поля Дата обработки"},
+        {"name": "FIELD_ID_REPEAT", "type": "text", "required": true, "hint": "ID поля Дата повтора"},
+        {"name": "FIELD_ID_CITY", "type": "text", "required": true, "hint": "ID поля Город"},
+        {"name": "DEFAULT_RANGE", "type": "select", "options": ["week", "month"], "default": "month"}
+      ]
+    }
+  }
+}
